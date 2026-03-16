@@ -65,7 +65,14 @@ The web interface (built with Streamlit) provides:
 - sbt
 
 # Run with SBT
-sbt run "machines/unary_add.json" "1+1="
+
+
+make
+
+cd Ft_Turing_Project/ft_turing
+
+sbt "run src/main/resources/MY_UTM_ADD.json \"1.+= . ABC aA1B.> bB1B1> bB+B1> bB=C.> #1+1= @\""
+
 
 ## Contact
 
